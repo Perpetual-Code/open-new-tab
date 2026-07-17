@@ -1,0 +1,10 @@
+{
+  "id": "open-in-new-tab",
+  "name": "Open in New Tab (Left‑click)",
+  "version": "1.1.0",
+  "minAppVersion": "0.15.0",
+  "description": "Single left‑click on a file in the explorer opens it in a new tab, exactly like VS Code’s behaviour.",
+  "author": "Your Name",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
